@@ -1,0 +1,1 @@
+# JAK-Fortune-Teller-Prog
